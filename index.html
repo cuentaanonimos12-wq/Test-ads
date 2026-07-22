@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ever Auto Services | Aire Acondicionado Automotriz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4f8;
+            color: #1a2a3a;
+        }
+
+        .top-bar {
+            background: #0b1a2e;
+            color: #aac9e9;
+            padding: 8px 0;
+            font-size: 13px;
+            text-align: center;
+            border-bottom: 2px solid #2d7fc1;
+        }
+
+        .top-bar span {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #0b1a2e;
+        }
+
+        .logo h1 span {
+            color: #2d7fc1;
+        }
+
+        .logo p {
+            font-size: 13px;
+            color: #6b7f94;
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+
+        .header-contact {
+            text-align: right;
+            font-size: 15px;
+        }
+
+        .header-contact .phone {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0b1a2e;
+        }
+
+        .header-contact .phone span {
+            color: #2d7fc1;
+        }
+
+        .header-contact small {
+            display: block;
+            color: #6b7f94;
+            font-size: 13px;
+        }
+
+        nav {
+            margin-top: 12px;
+            border-top: 1px solid #e9eef3;
+            padding-top: 12px;
+        }
+
+        nav a {
+            color: #1a2a3a;
+            text-decoration: none;
+            padding: 8px 18px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #2d7fc1;
+        }
+
+        nav a:first-child {
+            color: #2d7fc1;
+        }
+
+        .hero {
+            background: linear-gradient(145deg, #e8eef5 0%, #d5e1ed 100%);
+            padding: 60px 0 50px;
+            margin: 30px 0 20px;
+            border-radius: 18px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "❄️";
+            font-size: 200px;
+            position: absolute;
+            right: -30px;
+            bottom: -50px;
+            opacity: 0.08;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-text h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: #0b1a2e;
+            line-height: 1.2;
+        }
+
+        .hero-text h2 span {
+            color: #2d7fc1;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #2e4459;
+            margin: 18px 0 25px;
+            line-height: 1.7;
+        }
+
+        .hero-text .sub {
+            font-size: 15px;
+            color: #4d657e;
+            background: rgba(45, 127, 193, 0.1);
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            border-left: 4px solid #2d7fc1;
+        }
+
+        .btn-cita {
+            display: inline-block;
+            background: #2d7fc1;
+            color: #fff;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: 0.3s;
+            box-shadow: 0 6px 20px rgba(45, 127, 193, 0.35);
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-cita:hover {
+            background: #1a5f94;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(45, 127, 193, 0.4);
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image .icono-grande {
+            font-size: 140px;
+            display: block;
+            line-height: 1;
+        }
+
+        .hero-image p {
+            font-size: 14px;
+            color: #4d657e;
+            margin-top: 10px;
+            background: #fff;
+            padding: 8px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 45px 0;
+        }
+
+        .servicio-item {
+            background: #fff;
+            padding: 30px 22px;
+            border-radius: 14px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #eef3f8;
+        }
+
+        .servicio-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            border-color: #b8d4e8;
+        }
+
+        .servicio-item .icono {
+            font-size: 42px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .servicio-item h4 {
+            font-size: 18px;
+            color: #0b1a2e;
+            margin-bottom: 8px;
+        }
+
+        .servicio-item p {
+            font-size: 14px;
+            color: #5a728b;
+            line-height: 1.5;
+        }
+
+        .contacto-directo {
+            background: #ffffff;
+            padding: 50px 40px;
+            border-radius: 18px;
+            margin: 30px 0 40px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.05);
+            border: 1px solid #e9eef3;
+        }
+
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contacto-info h3 {
+            font-size: 28px;
+            color: #0b1a2e;
+            margin-bottom: 15px;
+        }
+
+        .contacto-info h3 span {
+            color: #2d7fc1;
+        }
+
+        .contacto-info p {
+            color: #4d657e;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .contacto-info .dato {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 14px 0;
+            font-size: 17px;
+        }
+
+        .contacto-info .dato .emoji {
+            font-size: 24px;
+            width: 40px;
+            text-align: center;
+        }
+
+        .contacto-info .dato strong {
+            color: #0b1a2e;
+        }
+
+        .contacto-info .dato span {
+            color: #2e4459;
+        }
+
+        .contacto-info .horario {
+            background: #f0f6fc;
+            padding: 18px 22px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border-left: 4px solid #2d7fc1;
+        }
+
+        .contacto-info .horario p {
+            margin: 4px 0;
+            font-size: 15px;
+        }
+
+        .contacto-form {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 14px;
+        }
+
+        .contacto-form h4 {
+            font-size: 20px;
+            color: #0b1a2e;
+            margin-bottom: 18px;
+        }
+
+        .contacto-form input,
+        .contacto-form textarea {
+            width: 100%;
+            padding: 14px 16px;
+            margin-bottom: 14px;
+            border: 1px solid #dce4ed;
+            border-radius: 10px;
+            font-size: 15px;
+            background: #fff;
+            transition: 0.3s;
+            font-family: inherit;
+        }
+
+        .contacto-form input:focus,
+        .contacto-form textarea:focus {
+            outline: none;
+            border-color: #2d7fc1;
+            box-shadow: 0 0 0 3px rgba(45, 127, 193, 0.15);
+        }
+
+        .contacto-form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .contacto-form .btn-enviar {
+            background: #0b1a2e;
+            color: #fff;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        .contacto-form .btn-enviar:hover {
+            background: #2d7fc1;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: #fff;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: 0.3s;
+            z-index: 999;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.5);
+        }
+
+        .whatsapp-float small {
+            position: absolute;
+            right: 75px;
+            background: #0b1a2e;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            white-space: nowrap;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float:hover small {
+            opacity: 1;
+        }
+
+        footer {
+            background: #0b1a2e;
+            color: #aac9e9;
+            padding: 40px 0 25px;
+            margin-top: 30px;
+        }
+
+        footer .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        footer h5 {
+            color: #fff;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #8aa9c9;
+        }
+
+        footer a {
+            color: #8aa9c9;
+            text-decoration: none;
+            display: block;
+            margin: 6px 0;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        footer .copy {
+            border-top: 1px solid #1a3050;
+            padding-top: 20px;
+            margin-top: 25px;
+            text-align: center;
+            font-size: 13px;
+            color: #5a7a9a;
+        }
+
+        @media (max-width: 768px) {
+            .header-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .header-contact {
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h2 {
+                font-size: 28px;
+            }
+
+            .hero-image .icono-grande {
+                font-size: 80px;
+            }
+
+            .servicios {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contacto-grid {
+                grid-template-columns: 1fr;
+            }
+
+            footer .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                font-size: 28px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .whatsapp-float small {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .servicios {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h2 {
+                font-size: 24px;
+            }
+
+            .btn-cita {
+                padding: 15px 35px;
+                font-size: 16px;
+            }
+
+            .contacto-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            📍 <span>Ever Auto Services</span> · Especialistas en Aire Acondicionado Automotriz · 🕒 Lunes a Sábado 8am - 6pm
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="header-flex">
+                <div class="logo">
+                    <h1>Ever<span>Auto</span></h1>
+                    <p>❄️ AIRE ACONDICIONADO AUTOMOTRIZ</p>
+                </div>
+                <div class="header-contact">
+                    <div class="phone">📞 <span>809-847-2265</span></div>
+                    <small>¡Llámanos y agenda tu cita hoy!</small>
+                </div>
+            </div>
+            <nav>
+                <a href="#">Inicio</a>
+                <a href="#">Servicios</a>
+                <a href="#">Nosotros</a>
+                <a href="#">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <h2>Aire Acondicionado <span>Automotriz</span> de Confianza</h2>
+                    <p>En <strong>Ever Auto Services</strong> llevamos más de 15 años reparando y manteniendo sistemas de aire acondicionado de todas las marcas y modelos.</p>
+                    <div class="sub">✅ Diagnóstico gratis · ✅ Trabajo garantizado · ✅ Precios justos</div>
+                    <br>
+                    <a href="#contacto" class="btn-cita">📲 Agenda tu cita ahora</a>
+                </div>
+                <div class="hero-image">
+                    <span class="icono-grande">❄️</span>
+                    <p>🚗 Especialistas en climatización</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicios">
+            <div class="servicio-item">
+                <span class="icono">🧊</span>
+                <h4>Recarga de Gas</h4>
+                <p>Recargamos el refrigerante de tu sistema con el gas adecuado para cada vehículo.</p>
+            </div>
+            <div class="servicio-item">
+                <span class="icono">🔧</span>
+                <h4>Reparación de Compresor</h4>
+                <p>Diagnóstico y reparación del compresor, el corazón del sistema de aire.</p>
+            </div>
+            <div class="servicio-item">
+                <span class="icono">🌡️</span>
+                <h4>Mantenimiento General</h4>
+                <p>Limpieza de filtros, revisión de mangueras y cambio de aceite del sistema.</p>
+            </div>
+            <div class="servicio-item">
+                <span class="icono">🛠️</span>
+                <h4>Cambio de Condensador</h4>
+                <p>Reemplazo del condensador dañado para recuperar la eficiencia del aire.</p>
+            </div>
+            <div class="servicio-item">
+                <span class="icono">🧹</span>
+                <h4>Limpieza de Conductos</h4>
+                <p>Eliminamos bacterias y malos olores de los ductos de ventilación.</p>
+            </div>
+            <div class="servicio-item">
+                <span class="icono">✅</span>
+                <h4>Diagnóstico Computarizado</h4>
+                <p>Usamos tecnología de punta para encontrar fallas con precisión.</p>
+            </div>
+        </section>
+
+        <section class="contacto-directo" id="contacto">
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <h3>📬 <span>Contáctanos</span> hoy mismo</h3>
+                    <p>Estamos listos para atenderte. Ya sea que necesites una recarga, una reparación o un mantenimiento completo, nuestro equipo de expertos te brindará el mejor servicio.</p>
+
+                    <div class="dato">
+                        <span class="emoji">📱</span>
+                        <div><strong>Teléfono:</strong> <span>809-847-2265</span></div>
+                    </div>
+
+                    <div class="horario">
+                        <p>🕒 <strong>Horario de atención:</strong></p>
+                        <p>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                        <p>Sábados: 8:00 AM - 2:00 PM</p>
+                        <p>Domingos: Cerrado</p>
+                    </div>
+                </div>
+
+                <div class="contacto-form">
+                    <h4>✉️ Escríbenos y te respondemos rápido</h4>
+                    <form>
+                        <input type="text" placeholder="Tu nombre completo" required>
+                        <input type="tel" placeholder="Tu teléfono" required>
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <input type="text" placeholder="Marca y modelo de tu vehículo">
+                        <textarea placeholder="Cuéntanos qué problema tiene tu aire acondicionado..."></textarea>
+                        <button type="submit" class="btn-enviar">📤 Enviar mensaje</button>
+                    </form>
+                    <p style="margin-top: 12px; font-size: 13px; color: #7a92aa; text-align: center;">Te contactaremos en menos de 24 horas</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <a href="https://wa.me/18095555678?text=Hola,%20quiero%20información%20sobre%20el%20servicio%20de%20aire%20acondicionado" class="whatsapp-float" target="_blank">
+        💬
+        <small>Chat por WhatsApp</small>
+    </a>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h5>🚗 Ever Auto Services</h5>
+                    <p>Especialistas en aire acondicionado automotriz con más de 15 años de experiencia en el mercado. Calidad, confianza y precios accesibles.</p>
+                </div>
+                <div>
+                    <h5>Enlaces</h5>
+                    <a href="#">Inicio</a>
+                    <a href="#">Servicios</a>
+                    <a href="#">Nosotros</a>
+                    <a href="#">Contacto</a>
+                </div>
+                <div>
+                    <h5>Contacto</h5>
+                    <p>📞 809-847-2265</p>
+                    <p>📍 Av. Principal #45, Santo Domingo</p>
+                </div>
+            </div>
+            <div class="copy">
+                &copy; 2026 Ever Auto Services · Todos los derechos reservados · <a href="#" style="display:inline; color:#5a7a9a;">Política de privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
