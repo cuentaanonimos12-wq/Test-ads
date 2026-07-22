@@ -4,6 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="mylead-verification" content="bbfb47f94f24792d61ddf74c3c2f9df7">
+    
+    <!-- ===== CÓDIGO DE ADSENSE DE GOOGLE ===== -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1369804740415691"
+     crossorigin="anonymous"></script>
+    <!-- ===== FIN CÓDIGO ADSENSE ===== -->
+    
     <title>Ever Auto Services | Aire Acondicionado Automotriz</title>
     <style>
         * {
@@ -114,6 +120,30 @@
         nav a:first-child {
             color: #2d7fc1;
         }
+
+        /* ===== BLOQUE DE ANUNCIOS ===== */
+        .ads-container {
+            background: #f8fafc;
+            border: 1px dashed #b8d4e8;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ads-container .placeholder {
+            color: #8a9bb0;
+            font-size: 14px;
+        }
+
+        .ads-container .placeholder strong {
+            color: #2d7fc1;
+        }
+        /* ===== FIN BLOQUE ANUNCIOS ===== */
 
         .hero {
             background: linear-gradient(145deg, #e8eef5 0%, #d5e1ed 100%);
@@ -251,108 +281,6 @@
             color: #5a728b;
             line-height: 1.5;
         }
-
-        /* ===== NUEVA SECCIÓN: REPUESTOS RECOMENDADOS (AFILIADOS) ===== */
-        .recomendados {
-            background: #ffffff;
-            padding: 45px 40px;
-            border-radius: 18px;
-            margin: 30px 0 40px;
-            box-shadow: 0 4px 25px rgba(0,0,0,0.05);
-            border: 1px solid #e9eef3;
-        }
-
-        .recomendados h3 {
-            font-size: 28px;
-            color: #0b1a2e;
-            margin-bottom: 8px;
-        }
-
-        .recomendados h3 span {
-            color: #2d7fc1;
-        }
-
-        .recomendados .subtitulo {
-            color: #5a728b;
-            font-size: 15px;
-            margin-bottom: 25px;
-        }
-
-        .productos-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-
-        .producto-card {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 20px 15px;
-            text-align: center;
-            transition: 0.3s;
-        }
-
-        .producto-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-            border-color: #b8d4e8;
-        }
-
-        .producto-card .emoji-prod {
-            font-size: 40px;
-            display: block;
-            margin-bottom: 8px;
-        }
-
-        .producto-card h4 {
-            font-size: 15px;
-            color: #0b1a2e;
-            margin-bottom: 5px;
-        }
-
-        .producto-card p {
-            font-size: 12px;
-            color: #5a728b;
-            margin-bottom: 12px;
-            line-height: 1.4;
-        }
-
-        .btn-afiliado {
-            display: inline-block;
-            background: #ff9900;
-            color: #fff;
-            padding: 8px 18px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .btn-afiliado:hover {
-            background: #e68a00;
-            transform: scale(1.05);
-        }
-
-        .btn-afiliado.autodoc {
-            background: #1a5f94;
-        }
-
-        .btn-afiliado.autodoc:hover {
-            background: #0b3d66;
-        }
-
-        .recomendados .aviso {
-            margin-top: 18px;
-            font-size: 12px;
-            color: #8a9bb0;
-            text-align: center;
-            border-top: 1px solid #e9eef3;
-            padding-top: 18px;
-        }
-
-        /* ===== FIN SECCIÓN AFILIADOS ===== */
 
         .contacto-directo {
             background: #ffffff;
@@ -591,10 +519,6 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            .productos-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-
             .contacto-grid {
                 grid-template-columns: 1fr;
             }
@@ -619,10 +543,6 @@
 
         @media (max-width: 480px) {
             .servicios {
-                grid-template-columns: 1fr;
-            }
-
-            .productos-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -671,6 +591,14 @@
     </header>
 
     <div class="container">
+
+        <!-- ===== ANUNCIO ADSENSE - ARRIBA ===== -->
+        <div class="ads-container">
+            <!-- Aquí Google mostrará anuncios automáticamente -->
+            <div class="placeholder">📢 <strong>Anuncio</strong> · Espacio publicitario</div>
+        </div>
+        <!-- ===== FIN ANUNCIO ===== -->
+
         <section class="hero">
             <div class="hero-grid">
                 <div class="hero-text">
@@ -686,6 +614,12 @@
                 </div>
             </div>
         </section>
+
+        <!-- ===== ANUNCIO ADSENSE - ENTRE SECCIONES ===== -->
+        <div class="ads-container">
+            <div class="placeholder">📢 <strong>Anuncio</strong> · Espacio publicitario</div>
+        </div>
+        <!-- ===== FIN ANUNCIO ===== -->
 
         <section class="servicios">
             <div class="servicio-item">
@@ -720,49 +654,11 @@
             </div>
         </section>
 
-        <!-- ===== NUEVA SECCIÓN: REPUESTOS RECOMENDADOS ===== -->
-        <section class="recomendados">
-            <h3>🛒 Repuestos <span>Recomendados</span></h3>
-            <p class="subtitulo">Compra los productos que necesitas a través de nuestros enlaces y ayuda a mantener este sitio web.</p>
-
-            <div class="productos-grid">
-                <!-- Producto 1 -->
-                <div class="producto-card">
-                    <span class="emoji-prod">🔩</span>
-                    <h4>Compresor de AC</h4>
-                    <p>Compresor nuevo para sistemas R134a. Compatible con múltiples marcas.</p>
-                    <!-- CAMBIA el href por tu enlace de afiliado de Autodoc -->
-                    <a href="https://www.autodoc.es/repuestos/aire-acondicionado?utm_source=affiliate&utm_medium=mylead&utm_campaign=everauto" class="btn-afiliado autodoc" target="_blank" rel="nofollow sponsored">Ver en Autodoc →</a>
-                </div>
-
-                <!-- Producto 2 -->
-                <div class="producto-card">
-                    <span class="emoji-prod">🧪</span>
-                    <h4>Gas Refrigerante R134a</h4>
-                    <p>Bote de 340g con aceite. Ideal para recargas rápidas.</p>
-                    <a href="https://www.autodoc.es/repuestos/aire-acondicionado/refrigerante-134a?utm_source=affiliate&utm_medium=mylead&utm_campaign=everauto" class="btn-afiliado autodoc" target="_blank" rel="nofollow sponsored">Ver en Autodoc →</a>
-                </div>
-
-                <!-- Producto 3 -->
-                <div class="producto-card">
-                    <span class="emoji-prod">🌡️</span>
-                    <h4>Kit de Manómetros</h4>
-                    <p>Kit completo para diagnóstico de presión en sistemas de AC.</p>
-                    <a href="https://www.autodoc.es/repuestos/aire-acondicionado/manometros?utm_source=affiliate&utm_medium=mylead&utm_campaign=everauto" class="btn-afiliado autodoc" target="_blank" rel="nofollow sponsored">Ver en Autodoc →</a>
-                </div>
-
-                <!-- Producto 4 -->
-                <div class="producto-card">
-                    <span class="emoji-prod">🧹</span>
-                    <h4>Limpiador de Evaporador</h4>
-                    <p>Elimina malos olores y bacterias del sistema de climatización.</p>
-                    <a href="https://www.autodoc.es/repuestos/aire-acondicionado/limpieza-evaporador?utm_source=affiliate&utm_medium=mylead&utm_campaign=everauto" class="btn-afiliado autodoc" target="_blank" rel="nofollow sponsored">Ver en Autodoc →</a>
-                </div>
-            </div>
-
-            <p class="aviso">🔗 Al comprar a través de estos enlaces, nos ayudas a seguir ofreciendo contenido gratuito. No hay coste extra para ti.</p>
-        </section>
-        <!-- ===== FIN SECCIÓN AFILIADOS ===== -->
+        <!-- ===== ANUNCIO ADSENSE - ENTRE SERVICIOS Y CONTACTO ===== -->
+        <div class="ads-container">
+            <div class="placeholder">📢 <strong>Anuncio</strong> · Espacio publicitario</div>
+        </div>
+        <!-- ===== FIN ANUNCIO ===== -->
 
         <section class="contacto-directo" id="contacto">
             <div class="contacto-grid">
@@ -797,6 +693,13 @@
                 </div>
             </div>
         </section>
+
+        <!-- ===== ANUNCIO ADSENSE - ABAJO ===== -->
+        <div class="ads-container">
+            <div class="placeholder">📢 <strong>Anuncio</strong> · Espacio publicitario</div>
+        </div>
+        <!-- ===== FIN ANUNCIO ===== -->
+
     </div>
 
     <a href="https://wa.me/18095555678?text=Hola,%20quiero%20información%20sobre%20el%20servicio%20de%20aire%20acondicionado" class="whatsapp-float" target="_blank">
